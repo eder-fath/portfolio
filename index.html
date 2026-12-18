@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#faf2e1">
+<meta name="description" content="I'm Ederson Fath, a Business Administration student from Soledade, Brazil, based in Tucson, Arizona. My story connects international trade, event marketing, music and photography.">
+<title>Ederson Fath — Marketing &amp; Events</title>
+<style>
+*{box-sizing:border-box}
+:root{--paper:#fbf5e8;--ink:#102f38;--muted:#425558;--accent:#b84222;--orange:#ee663b;--rule:#18363e3b;--sky:#faf3df;--deep:#112f39;--white:#fff6df;--pad:clamp(22px,7.3vw,160px);--serif:Georgia,'Times New Roman',serif;--sans:'Avenir Next','Segoe UI',Arial,sans-serif;--mono:'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+html{scroll-behavior:smooth;scroll-padding-top:14px}
+body{margin:0;color:var(--ink);background:var(--paper);font:17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+body.night{--paper:#102734;--ink:#fff2da;--muted:#c5d4d9;--accent:#ffa779;--orange:#ff905f;--rule:#faf3e140;--sky:#14263e;--deep:#0a1d2c}
+a{color:inherit;text-decoration:none}
+button,summary{font:inherit;color:inherit;cursor:pointer}
+button{border:0;background:none;padding:0}
+svg{display:block;flex:none}
+:focus-visible{outline:3px solid #eb784b;outline-offset:6px}
+.skip{position:fixed;z-index:10;top:-140px;left:16px;background:var(--paper);padding:10px 20px}
+.skip:focus{top:10px}
+.frame{width:min(calc(100% - 2 * var(--pad)),1510px);margin-inline:auto}
+.micro{font:600 12px/1.4 var(--mono);letter-spacing:.125em;text-transform:uppercase}
+.hero{min-height:clamp(760px,100svh,1090px);isolation:isolate;position:relative;display:flex;flex-direction:column;background:var(--sky);overflow:hidden}
+#desert{position:absolute;inset:0;z-index:-1;width:100%;height:100%}
+header{height:clamp(86px,11.8vh,124px);display:grid;grid-template-columns:1fr auto 1fr;align-items:center}
+.logo{display:flex;align-items:center;width:fit-content;font:700 37px/.95 var(--serif);letter-spacing:-.1em}
+.logo span{margin-left:5px;width:8px;height:8px;border-radius:50%;align-self:flex-end;margin-bottom:4px;background:var(--orange)}
+nav{display:flex;gap:clamp(20px,3.2vw,60px);font-size:15px;font-weight:550}
+nav a{position:relative;padding-block:11px}
+nav a:after{content:'';position:absolute;bottom:5px;left:0;width:100%;height:2px;transform:scaleX(0);transform-origin:left;background:var(--orange);transition:transform .22s}
+nav a:hover:after,nav a:focus-visible:after{transform:scaleX(1)}
+.mode{justify-self:end;display:flex;align-items:center;gap:9px;padding:10px 16px;font-size:14px;font-weight:550;border:1px solid var(--rule);border-radius:50px;transition:background .18s}
+.mode:hover{background:#d3876126}
+.night .moon,body:not(.night) .day{display:none}
+.intro{flex:1;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding-block:clamp(27px,5.4vh,76px) clamp(120px,15vh,170px)}
+.eyebrow{display:flex;align-items:center;gap:14px;color:var(--accent)}
+.eyebrow:before{content:'';display:block;width:34px;height:2px;background:currentColor}
+h1,h2,h3,p,figure{margin:0}
+h1,h2,h3{font-family:var(--serif);font-weight:400}
+h1{font-size:clamp(102px,min(11.6vw,18.6vh),218px);line-height:.88;letter-spacing:-.073em;margin:clamp(26px,3.4vh,44px) 0 24px -.039em}
+h1 em{font-weight:400;letter-spacing:-.074em}
+h1 b{font-weight:400;color:var(--orange)}
+.lead{max-width:min(37vw,465px);font-size:clamp(18px,1.48vw,24px);line-height:1.46;letter-spacing:-.014em;text-wrap:pretty}
+.cta{display:inline-flex;align-items:center;gap:24px;margin-top:30px;padding:15px 24px 15px 26px;font-size:15px;font-weight:600;background:var(--ink);color:var(--paper);border-radius:40px;transition:transform .18s}
+.cta:hover{transform:translateY(-3px)}
+.where{position:absolute;inset:auto 0 30px;display:flex;align-items:center;gap:10px;font-size:11px;letter-spacing:.09em;font-weight:500;color:var(--white)}
+.where time{margin-left:4px;display:flex;gap:14px;align-items:center}
+.where time:before{content:'';width:3px;height:3px;border-radius:100%;background:currentColor}
+.where .location{margin-left:auto;opacity:.82;font-weight:400}
+section{padding-block:clamp(82px,10vw,172px)}
+h2{font-size:clamp(48px,5.6vw,98px);line-height:1.03;letter-spacing:-.055em;text-wrap:balance}
+h2 em{font-weight:400}
+.story{display:grid;grid-template-columns:1fr 1fr;gap:8.5%;align-items:start}
+.story h2,.work h2,.personal h2{margin-top:28px}
+.story h2 em{color:var(--accent)}
+.story .words{padding-top:39px}
+.words p,.rows p{color:var(--muted);font-size:clamp(17px,1.29vw,21px);max-width:58ch;line-height:1.68}
+.words p+p{margin-top:1.05em}
+.route{width:min(90%,385px);height:auto;margin-top:42px;overflow:visible}
+.work{background:var(--deep);color:var(--white)}
+.work .eyebrow{color:#ff976e}
+.work h2{max-width:16em}
+.work h2 em{color:#ffa17b}
+.examples-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px 28px;flex-wrap:wrap}
+.all-examples{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:44px;min-width:166px;padding:9px 16px;border:1px solid #ffba9c88;border-radius:32px;font:600 14px/1.4 var(--sans);color:#ffba9c}
+.all-examples[hidden]{display:none}
+.all-examples:hover{background:#fff6df14}
+.all-examples svg{transition:transform .18s}
+.all-examples[aria-expanded="true"] svg{transform:rotate(180deg)}
+.rows{margin-top:clamp(26px,3vw,53px);border-top:1px solid #fff5da42}
+details{border-bottom:1px solid #fff5da42}
+summary{display:flex;align-items:center;gap:clamp(18px,3vw,52px);list-style:none;padding:28px 0}
+summary::-webkit-details-marker{display:none}
+summary span{color:#ff9f78}
+summary h3{font:400 clamp(25px,2.55vw,41px)/1.25 var(--serif);letter-spacing:-.02em}
+summary svg{margin-left:auto;transition:transform .18s}
+details[open] summary svg{transform:rotate(45deg)}
+.rows p{color:#f6efdecc;margin:0 4% 38px calc(18px + clamp(18px,3vw,52px));max-width:66ch}
+.personal{display:grid;align-items:center;grid-template-columns:1fr 1fr;gap:9%}
+.personal .words{margin-top:28px}
+.record{position:relative;aspect-ratio:1.15;overflow:hidden;background:#e56841;border-radius:3px}
+.record svg{width:100%;height:100%}
+.record .disc{transform-origin:325px 219px}
+.record:hover .disc{animation:spin 12s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;padding-block:31px 40px;border-top:1px solid var(--rule);font-size:14px}
+footer a{display:flex;align-items:center;gap:9px;font-weight:600}
+footer a:hover{color:var(--accent)}
+@media(max-width:1000px){:root{--pad:5.3vw}.hero{min-height:clamp(740px,95svh,960px)}.lead{max-width:42vw}.intro{padding-bottom:145px}.story,.personal{gap:5%}.where{bottom:25px}}
+@media(max-width:760px){
+ :root{--pad:6.1vw}
+ header{height:76px;display:flex;justify-content:space-between;gap:14px}
+ .logo{font-size:28px}.logo span{width:6px;height:6px;margin-left:3px;margin-bottom:3px}
+ nav{font-size:13px;gap:clamp(13px,4vw,30px)}
+ .mode{height:37px;width:37px;justify-content:center;padding:0}.mode span{display:none}
+ .hero{min-height:max(816px,100svh)}
+ .intro{justify-content:flex-start;padding-block:clamp(43px,7.5vh,86px) 340px}
+ .eyebrow{font-size:10.5px;gap:11px}.eyebrow:before{width:25px}
+ h1{font-size:clamp(86px,23.4vw,130px);margin-block:25px 22px}
+ .lead{max-width:min(93%,400px);font-size:18px;line-height:1.45}
+ .cta{margin-top:24px;padding:12px 20px 12px 22px;gap:17px;font-size:14px}
+ .where{font-size:10px;bottom:20px;gap:7px}.where .location{display:none}
+ .story,.personal{grid-template-columns:1fr;gap:36px}
+ .story .words{padding-top:0}.route{width:78%;margin-top:30px}
+ .personal figure{order:2}.personal .words{margin-top:22px}
+ summary{padding:23px 0;gap:15px}summary h3{font-size:23px}summary svg{width:21px}
+ .rows p{margin-left:0;margin-bottom:32px}
+ section{padding-block:72px}.story h2,.work h2,.personal h2{margin-top:20px}
+ footer{font-size:13px}
+}
+@media(max-width:370px){nav{gap:10px;font-size:12px}header{gap:6px}.mode{width:32px;height:32px}.lead{font-size:16px}.hero{min-height:778px}h1{font-size:24vw}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#story">Skip to my story</a>
+<main>
+<div class="hero" id="top">
+<canvas id="desert" aria-hidden="true"></canvas>
+<header class="frame">
+<a class="logo" href="#top" aria-label="Ederson Fath, home">EF<span></span></a>
+<nav aria-label="Page sections">
+ <a href="#story">My story</a><a href="#events">Events</a><a href="#creative">Off the clock</a>
+</nav>
+<button class="mode" id="mode" type="button" aria-label="Switch to night view" aria-pressed="false">
+<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <path class="moon" d="M20.6 14.2A9 9 0 0 1 9.8 3.4 9 9 0 1 0 20.6 14.2Z"/>
+ <g class="day"><circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></g>
+</svg><span>Night view</span>
+</button>
+</header>
+<div class="frame intro">
+ <div class="micro eyebrow">Marketing &amp; events</div>
+ <h1>Ederson<br><em>Fath</em><b>.</b></h1>
+ <p class="lead">I’m Eder, a Brazilian business student in Tucson. I love figuring out what makes people show up for an event.</p>
+ <a class="cta" href="#story">Read my story <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3v14m-6-6 6 6 6-6"/></svg></a>
+</div>
+<div class="where frame micro">
+ <svg width="16" height="18" viewBox="0 0 20 22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M18 9c0 5-8 12-8 12S2 14 2 9a8 8 0 1 1 16 0Z"/><circle cx="10" cy="9" r="2.6"/></svg>
+ Tucson, Arizona <time id="clock"></time><span class="location">32°13′ N &nbsp; 110°58′ W</span>
+</div>
+</div>
+<section id="story" class="story frame" aria-labelledby="story-title">
+ <div>
+ <div class="micro eyebrow">My story</div>
+ <h2 id="story-title">From Soledade<br>to <em>Tucson.</em></h2>
+ <svg class="route" viewBox="0 0 360 68" fill="none" aria-hidden="true">
+  <path d="M9 51Q83 -3 163 32T350 14" stroke="currentColor" stroke-opacity=".55" stroke-width="1.6" stroke-dasharray="4 6"/>
+  <g fill="var(--orange)"><circle cx="9" cy="51" r="6"/><circle cx="350" cy="14" r="6"/></g>
+  <path d="M169 35l-6-11 3 1 9 9 10 3-4-19 4 1 8 20 15 5q7 5-2 5l-15-3-17 12-4-2 11-12-9-3-11 3-3-2z" fill="currentColor"/>
+ </svg>
+ </div>
+ <div class="words">
+ <p>I’m from Soledade, a city in southern Brazil. My background is in international trade, and I spent years in marketing and exporting crystals and minerals.</p>
+ <p>With a stone, a photo can show the color and texture. With an event, the challenge is different. How do you show someone what a room will feel like before they walk in?</p>
+ <p>That’s one of my favorite questions in event marketing. I now live in Tucson, Arizona, and I’m pursuing a bachelor’s degree in Business Administration at Oikos University.</p>
+ </div>
+</section>
+<section class="work" id="events" aria-labelledby="events-title">
+ <div class="frame">
+ <div class="micro eyebrow">Event marketing</div>
+ <div class="examples-head">
+  <h2 id="events-title">Before the doors <em>open.</em></h2>
+  <button type="button" class="all-examples" id="examples-toggle" aria-controls="guest-examples" aria-expanded="false" hidden>
+   <span>Open all examples</span>
+   <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 5.5 8 10.5 13 5.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+ </div>
+ <div class="rows" id="guest-examples">
+ <details open>
+  <summary><span class="micro">01</span><h3>Give people a reason to come</h3><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M2 12h20" stroke="currentColor" stroke-width="1.5"/></svg></summary>
+  <p>Imagine you see an ad for a drum circle this Thursday. You’ve never played, and you don’t own a drum. I’d put “Drums provided. Beginners welcome.” right next to the date. Four words can answer both questions before you even tap the ad.</p>
+ </details>
+ <details>
+  <summary><span class="micro">02</span><h3>Make booking feel simple</h3><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M2 12h20" stroke="currentColor" stroke-width="1.5"/></svg></summary>
+  <p>When you tap the ad, I’d take you straight to Thursday’s session. You could check the time, location, and full price on your phone, choose one ticket, and pay. Why make you search a calendar for a date you already picked?</p>
+ </details>
+ <details>
+  <summary><span class="micro">03</span><h3>Learn from ticket sales</h3><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M2 12h20" stroke="currentColor" stroke-width="1.5"/></svg></summary>
+  <p>Once you book, I’d send an email with your ticket, directions, and when to arrive. If many people tapped the ad but few bought tickets, I’d use AI to compare clicks and orders by event date. Then I’d try the booking process on my phone to see where someone might get stuck.</p>
+ </details>
+ </div>
+ </div>
+</section>
+<section class="personal frame" id="creative" aria-labelledby="creative-title">
+<figure class="record">
+ <svg viewBox="0 0 540 470" aria-hidden="true" preserveAspectRatio="xMidYMid slice">
+ <defs>
+ <pattern id="groove" patternUnits="userSpaceOnUse" width="6" height="6"><path d="M0 6L6 0" stroke="#f9e7b6" stroke-opacity=".15" stroke-width="1.5"/></pattern>
+ <radialGradient id="vinyl" spreadMethod="repeat" gradientUnits="userSpaceOnUse" cx="325" cy="219" r="5"><stop stop-color="#143541"/><stop offset=".64" stop-color="#183541"/><stop offset=".9" stop-color="#47616a"/><stop offset="1" stop-color="#193d49"/></radialGradient>
+ </defs>
+ <rect width="540" height="470" fill="#ed7949"/>
+ <path d="M0 0h370L0 365Z" fill="#ffcc86"/><path d="M0 0h370L0 365Z" fill="url(#groove)"/>
+ <circle cx="325" cy="219" r="260" fill="#112936"/>
+ <circle cx="325" cy="219" r="250" fill="url(#vinyl)"/>
+ <path d="M325 219L275 -26Q357 -45 449 1ZM325 219L375 464Q293 483 201 437Z" fill="#b8c8c5" opacity=".11"/>
+ <g class="disc">
+ <circle cx="325" cy="219" r="103" fill="#112936"/><circle cx="325" cy="219" r="93" fill="#ffcc86"/>
+ <path d="M232 219a93 93 0 0 0 186 0Z" fill="#e86640"/>
+ <text x="325" y="192" font-family="Georgia,serif" font-size="35" fill="#12313c" text-anchor="middle" letter-spacing="3">FATH</text>
+ <circle cx="325" cy="219" r="9" fill="#112936"/>
+ <g fill="none" stroke="#102f38" stroke-width="2.5"><path d="M277 259q12-14 24 0t24 0t24 0t24 0M277 270q12-14 24 0t24 0t24 0t24 0"/></g>
+ </g>
+ </svg>
+</figure>
+<div>
+ <div class="micro eyebrow">Off the clock</div>
+ <h2 id="creative-title">Behind the decks<br>and the <em>lens.</em></h2>
+ <div class="words">
+ <p>From 2014 to 2020, I played electronic music as a DJ under the name FATH. I still love house and tech house, especially the moment a track changes the energy in a room.</p>
+ <p>When I travel, I like to take photos and shoot video. A camera gives me a reason to slow down and pay attention to a place.</p>
+ </div>
+</div>
+</section>
+</main>
+<footer class="frame"><span>Ederson Fath &nbsp;·&nbsp; Tucson, Arizona</span><a href="#top">Back to top <svg width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 17V3m-6 6 6-6 6 6"/></svg></a></footer>
+<script>
+'use strict';
+const canvas=document.getElementById('desert'), button=document.getElementById('mode'), clock=document.getElementById('clock');
+const nowAZ=new Intl.DateTimeFormat('en-US',{timeZone:'America/Phoenix',hour:'numeric',minute:'2-digit'});
+function showTime(){clock.textContent=nowAZ.format(new Date())}
+showTime();setInterval(showTime,15000);
+// Each native disclosure remains usable on its own, even without JavaScript.
+const exampleToggle=document.getElementById('examples-toggle');
+const guestExamples=[...document.querySelectorAll('#guest-examples details')];
+function syncExamples(){
+ const allOpen=guestExamples.every(item=>item.open);
+ exampleToggle.setAttribute('aria-expanded',String(allOpen));
+ exampleToggle.querySelector('span').textContent=allOpen?'Close all examples':'Open all examples';
+}
+exampleToggle.addEventListener('click',()=>{
+ const openAll=guestExamples.some(item=>!item.open);
+ guestExamples.forEach(item=>{item.open=openAll});
+ syncExamples();
+});
+guestExamples.forEach(item=>item.addEventListener('toggle',syncExamples));
+syncExamples();
+exampleToggle.hidden=false;
+// A seeded, layered Sonoran landscape. Draw locally so the HTML works offline.
+function landscape(){
+ const dark=document.body.classList.contains('night');
+ const w=canvas.clientWidth,h=canvas.clientHeight,mobile=w<=760;
+ const scale=Math.min(2,window.devicePixelRatio||1,2600/w,2400/h);
+ canvas.width=Math.round(w*scale); canvas.height=Math.round(h*scale);
+ const ctx=canvas.getContext('2d',{alpha:false});
+ let seed=72541;
+ const random=()=>{seed=(1664525*seed+1013904223)>>>0;return seed/4294967296};
+ const range=(a,b)=>a+(b-a)*random();
+ function disk(x,y,r,c){ctx.fillStyle=c;ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.fill()}
+ function stroke(path,c,b){ctx.strokeStyle=c;ctx.lineWidth=b;ctx.stroke(new Path2D(path))}
+ function fill(path,c){ctx.fillStyle=c;ctx.fill(new Path2D(path))}
+ function gradient(a,b,stops){const g=ctx.createLinearGradient(0,a,0,b);stops.forEach(([o,c])=>g.addColorStop(o,c));return g}
+ const bg=gradient(0,canvas.height,dark?[[0,'#0d2139'],[.5,'#214569'],[.83,'#74627d'],[1,'#f49779']]:[[0,'#fbf5e7'],[.48,'#fcf0d8'],[.78,'#ffdcaa'],[1,'#fbac71']]);
+ ctx.fillStyle=bg;ctx.fillRect(0,0,canvas.width,canvas.height);
+ const X=mobile?630:0,W=1600-X,unit=canvas.width/W;
+ const depth=mobile?Math.min(canvas.height*.495,unit*905):canvas.height;
+ const sy=depth/1000;
+ ctx.setTransform(unit,0,0,sy,-X*unit,canvas.height-depth);
+ const sx=mobile?1190:1120, sunY=mobile?357:409,rad=mobile?163:Math.min(178,203*sy/unit+63);
+ ctx.save();ctx.translate(sx,sunY);ctx.scale(1,unit/sy);
+ const glow=ctx.createRadialGradient(0,0,rad*.7,0,0,rad*3.3);
+ glow.addColorStop(0,dark?'#ffdab424':'#ffb05c80');glow.addColorStop(1,'#ffbd7800');disk(0,0,rad*3.4,glow);
+ disk(0,0,rad,dark?'#ffebc9':gradient(-rad,rad,[[0,'#f9703e'],[1,'#ffb248']]));
+ if(dark){for(let i=0;i<55;i++){let a=random()*6.28,d=range(0,rad*.85);disk(d*Math.cos(a),d*Math.sin(a),range(2,rad*.08),'#dd9e782b')}}
+ ctx.restore();
+ if(dark){
+  for(let i=0;i<195;i++){
+   let x=range(X,1600),y=range(1000-1000*canvas.height/depth,670);
+   if(Math.hypot(x-sx,(sunY-y)*sy/unit)<rad+12||(!mobile&&x<715)||mobile&&y<80&&x<1290)continue;
+   disk(x,y,range(.4,2.2),'#fff5da99');
+   if(i%13===0)stroke('M'+(x-6)+' '+y+'h12 M'+x+' '+(y-7)+'v14','#fff6ceac',1.5)
+  }
+ }
+ function cloud(x,y,n){
+  ctx.save();ctx.translate(x,y);ctx.scale(n,n);ctx.fillStyle=dark?'#9ec9db2b':'#fff9e8bc';
+  for(let i=0;i<11;i++){
+   let a=range(-130,130),b=range(-8,10)+Math.abs(a)*.13;
+   ctx.beginPath();ctx.ellipse(a,b,range(43,109),range(1.5,9),-.018,0,Math.PI*2);ctx.fill()
+  }ctx.restore()
+ }
+ cloud(840,408,.72);cloud(1512,235,.85);cloud(1260,443,1.25);cloud(1465,302,.33);cloud(909,435,.36);
+ function bird(x,y,z){
+  ctx.save();ctx.translate(x,y);ctx.scale(z,z);ctx.rotate(range(-.28,.28));
+  fill('M-18 -6Q-8 -7 0 0Q7 -8 19 -8Q7 -5 0 5Q-8 -3 -18 -6Z',dark?'#f6daba':'#344348');ctx.restore()
+ }
+ bird(825,289,.77);bird(873,260,.53);bird(900,308,.36);bird(855,322,.4);
+ // Displace the ridgelines on several scales for a craggy, screen-printed edge.
+ const colors=dark?['#696477','#494f70','#364468','#243d59','#193149','#102538','#091a2b']:['#f7b477','#e98553','#c4573b','#94433b','#4b4444','#26434a','#102e39'];
+ function ridge(keys,amp,col,facet){
+  const a=new Float32Array(1601);
+  let j=1;for(let x=0;x<=1600;x++){
+   if(x>keys[j][0])j++;
+   const p=keys[j-1],q=keys[j];a[x]=p[1]+(q[1]-p[1])*(x-p[0])/(q[0]-p[0]);
+  }
+  for(let step=61;step>=1;step=Math.floor(step/2)){
+   let l=random()-.5,r=random()-.5;
+   for(let x=0;x<=1600;x++){
+    if(!(x%step)){l=r;r=random()-.5}
+    a[x]+=amp*Math.pow(step/60,.66)*(l+(r-l)*(x%step)/step);
+   }
+  }
+  ctx.beginPath();ctx.moveTo(0,1010);
+  for(let i=0;i<=1600;i++)ctx.lineTo(i,a[i]);
+  ctx.lineTo(1600,1010);ctx.closePath();ctx.fillStyle=col;ctx.fill();
+  if(facet){
+   ctx.save();ctx.clip();
+   for(let i=0;i<180;i++){
+    const x=Math.floor(range(0,1599)),y=a[x]-1,d=range(12,150),b=range(8,56);
+    ctx.fillStyle=random()>.37?(dark?'#adb0da14':'#ffce841d'):(dark?'#020f291c':'#4f1a2914');
+    ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(x-b*.4,y+d*.4);ctx.lineTo(x-b*.15,y+d*.35);ctx.lineTo(x-b*1.8,y+d);ctx.lineTo(x-b*.6,y+d*.6);ctx.lineTo(x,y+d*.6);ctx.lineTo(x+b*.27,y+d*.1);ctx.closePath();ctx.fill()
+   }ctx.restore()
+  }
+  return a;
+ }
+ ridge([[0,796],[310,802],[577,755],[690,663],[746,648],[788,581],[831,564],[879,508],[918,528],[951,497],[1025,537],[1064,512],[1096,515],[1173,473],[1242,463],[1304,403],[1386,411],[1446,324],[1504,378],[1563,309],[1600,328]],26,colors[0],true);
+ ridge([[0,826],[318,828],[578,778],[698,693],[756,699],[840,622],[923,589],[973,551],[1022,583],[1044,573],[1112,616],[1185,571],[1245,516],[1289,536],[1442,469],[1481,426],[1559,404],[1600,369]],34,colors[1],true);
+ ridge([[0,853],[499,841],[688,741],[840,708],[954,641],[1030,649],[1196,578],[1232,572],[1264,527],[1310,537],[1403,499],[1477,533],[1513,522],[1600,450]],20,colors[2],true);
+ ridge([[0,869],[356,845],[620,800],[709,751],[818,765],[924,721],[985,712],[1122,672],[1174,678],[1210,647],[1326,663],[1460,609],[1568,560],[1600,569]],17,colors[3],true);
+ const low=ridge([[0,899],[237,856],[501,848],[686,808],[798,797],[979,770],[1105,718],[1198,730],[1391,670],[1476,690],[1600,664]],13,colors[4],false);
+ function saguaro(x,y,z,c,flip,detail){
+  ctx.save();ctx.translate(x,y);ctx.scale(flip?-z:z,z);
+  ctx.lineCap='round';ctx.lineJoin='round';
+  const trunk='M-16 6Q-19 -85 -21 -197L-22 -464Q-23 -495 -2 -498Q20 -497 21 -470L20 -266Q19 -111 15 6Z';
+  const left='M-9 -237C-90 -240 -93 -281 -93 -325L-93 -368';
+  const right='M10 -167C92 -166 102 -204 102 -250L102 -301';
+  fill(trunk,c);stroke(left,c,32);stroke(right,c,33);
+  stroke('M-78 -274Q-130 -277 -127 -313L-127 -336',c,17);
+  stroke('M90 -197Q139 -207 138 -239L138 -252',c,17);
+  if(detail){
+   const light=dark?'#56677f':'#64716a';
+   ctx.globalAlpha=.6;
+   stroke('M-11 -4Q-19 -428 -15 -471Q-14 -491 -3 -493',light,3.4);
+   stroke('M-10 -253Q-78 -252 -80 -309L-80 -365',light,2.8);
+   stroke('M-15 -231Q-103 -234 -106 -309L-106 -365',light,3.5);
+   stroke('M26 -155Q114 -162 115 -236L115 -299M23 -182Q88 -183 89 -236L89 -300',light,3);
+   ctx.globalAlpha=.34;
+   for(let j=-1;j<=2;j++)stroke('M'+(j*6)+' -5 Q'+(j*7+2)+' -412 '+(j*6)+' -478',light,1.9);
+   for(let i=0;i<155;i++){let a=range(-465,-7);stroke('M'+(random()<.5?-19:18)+' '+a+'l'+range(-5,6)+' -6',c,1.1)}
+  }ctx.restore()
+ }
+ for(let i=0;i<36;i++){const x=Math.floor(range(765,1600));saguaro(x,low[x]+13,range(.034,.118),colors[4],i%2,false)}
+ function bush(x,y,z,col){
+  ctx.save();ctx.translate(x,y);ctx.scale(z,z);ctx.strokeStyle=col;ctx.fillStyle=col;ctx.beginPath();ctx.lineWidth=1.9;
+  for(let j=0;j<38;j++){
+   let d=range(-1.45,1.45),l=range(15,60),xx=l*Math.sin(d),yy=-l*Math.cos(d);
+   ctx.moveTo(0,1);ctx.quadraticCurveTo(xx*.35,yy*.67,xx,yy);ctx.lineTo(xx-2,yy-4);ctx.moveTo(xx*.65,yy*.71);ctx.lineTo(xx*.62-4,yy*.87);
+  }ctx.stroke();ctx.restore()
+ }
+ const mid=ridge([[0,918],[198,891],[304,880],[535,900],[746,843],[812,847],[969,823],[1111,793],[1219,811],[1357,756],[1422,767],[1600,696]],15,colors[5],false);
+ for(let i=0;i<250;i++){let x=Math.floor(range(0,1600));bush(x,mid[x]+4,range(.07,.42),colors[5])}
+ [[746,.21],[909,.39],[854,.14],[1080,.19],[1182,.34],[1242,.15],[1574,.47],[225,.12],[542,.2]].forEach(([x,z],i)=>saguaro(x,mid[x]+12,z,colors[5],i%2,false));
+ const fg=ridge([[0,925],[113,907],[261,921],[419,913],[537,925],[715,905],[888,888],[1029,899],[1171,864],[1251,835],[1358,809],[1457,796],[1600,792]],11,colors[6],false);
+ for(let i=0;i<380;i++){let x=Math.floor(range(0,1600));bush(x,fg[x]+5,range(.09,.56),colors[6])}
+ saguaro(1379,fg[1379]+20,mobile?1.01:1.17,colors[6],false,true);
+ saguaro(1290,fg[1290]+21,.33,colors[6],true,false);
+ saguaro(806,fg[806]+20,.47,colors[6],true,true);
+ saguaro(889,fg[889]+20,.25,colors[6],false,false);
+ saguaro(630,fg[630]+16,.26,colors[6],false,false);
+ function yucca(x,y,z){
+  ctx.save();ctx.translate(x,y);ctx.scale(z,z);
+  for(let i=0;i<42;i++){
+   const angle=range(-1.42,1.42),len=range(37,128);
+   ctx.save();ctx.rotate(angle);fill('M0 9Q-21 -44 0 -'+len+' Q-4 -60 8 9Z',colors[6]);ctx.restore();
+  }ctx.restore()
+ }
+ [[28,.81],[76,.46],[365,.36],[699,.76],[765,.41],[997,.7],[1248,.86],[1460,.82],[1551,1.51]].forEach(([x,z])=>yucca(x,fg[x]+17,z));
+ function ocotillo(x,y,k){
+  for(let i=0;i<16;i++){
+   let dx=range(-82,83)*k,l=range(80,215)*k,xx=x+dx,yy=y-l+Math.abs(dx)*.65;
+   stroke('M'+x+' '+y+' Q'+(x+dx*.77)+' '+(y-l*.4)+' '+xx+' '+yy,colors[6],3*k);
+   for(let j=0;j<8;j++)disk(xx+range(-2,2)*k+dx*j/130,yy-j*1.9*k,range(1,4)*k,dark?'#566581':'#cb4928')
+  }
+ }
+ ocotillo(1535,fg[1535]+26,1.1);ocotillo(1086,fg[1086]+13,.59);ocotillo(682,fg[682]+24,.45);
+ if(!mobile){
+  const fade=ctx.createLinearGradient(0,0,836,0);
+  fade.addColorStop(0,dark?'#13283b':'#fbf4e5');fade.addColorStop(.56,dark?'#13283bde':'#fbf4e5ec');fade.addColorStop(1,dark?'#13283b00':'#fbf4e500');
+  ctx.save();ctx.beginPath();ctx.moveTo(0,0);ctx.lineTo(900,0);ctx.lineTo(900,808);ctx.lineTo(0,822);ctx.closePath();ctx.clip();
+  for(let j=0;j<825;j+=3){ctx.globalAlpha=Math.max(0,Math.min(1,(821-j)/145));ctx.fillStyle=fade;ctx.fillRect(0,j,850,3.8)}
+  ctx.restore()
+ }
+ // Fine paper grain, with slightly stronger ink variation in the shadows.
+ ctx.setTransform(1,0,0,1,0,0);
+ const paper=ctx.getImageData(0,0,canvas.width,canvas.height),data=paper.data;
+ for(let i=0;i<data.length;i+=4){
+  const g=(random()+random()-1)*(data[i]>238?10:19);
+  data[i]+=g;data[i+1]+=g;data[i+2]+=g;
+ }
+ ctx.putImageData(paper,0,0);
+}
+button.addEventListener('click',()=>{
+ const dark=document.body.classList.toggle('night');
+ const label=dark?'Day view':'Night view';
+ button.querySelector('span').textContent=label;
+ button.setAttribute('aria-label','Switch to '+label.toLowerCase());
+ button.setAttribute('aria-pressed',String(dark));
+ document.querySelector('meta[name="theme-color"]').content=dark?'#102734':'#faf2e1';
+ landscape();
+});
+let timer;
+if('ResizeObserver' in window){
+ let previous=canvas.clientWidth+'x'+canvas.clientHeight;
+ new ResizeObserver(()=>{
+  const size=canvas.clientWidth+'x'+canvas.clientHeight;
+  if(size===previous)return;
+  previous=size;clearTimeout(timer);timer=setTimeout(landscape,85);
+ }).observe(canvas);
+}else{window.addEventListener('resize',()=>{clearTimeout(timer);timer=setTimeout(landscape,85)})}
+landscape();
+</script>
+</body>
+</html>
